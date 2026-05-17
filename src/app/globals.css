@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4ecde;
+  --foreground: #17211d;
+  --card: #fff9f0;
+  --surface: #f7efe2;
+  --muted: #5f6d69;
+  --border: #d8cdbc;
+  --accent: #1d6d63;
+  --accent-strong: #145248;
+  --accent-2: #d96f33;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-surface: var(--surface);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-2: var(--accent-2);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  background-image:
+    radial-gradient(circle at top left, rgba(217, 111, 51, 0.18), transparent 24%),
+    radial-gradient(circle at top right, rgba(29, 109, 99, 0.16), transparent 26%),
+    linear-gradient(180deg, #f8f1e7 0%, #f4ecde 45%, #efe5d5 100%);
+  font-family: var(--font-geist-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(29, 109, 99, 0.18);
+  color: var(--foreground);
+}
